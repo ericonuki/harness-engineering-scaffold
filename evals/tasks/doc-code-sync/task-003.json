@@ -1,0 +1,19 @@
+{
+  "task_id": "doc-code-sync-003",
+  "capability": "doc-code-sync",
+  "inputs": {
+    "doc_path": "evals/fixtures/sample-repo/README.md",
+    "code_root": "evals/fixtures/sample-repo/src/",
+    "commit_sha": "scaffold-heavy-drift"
+  },
+  "expected": {
+    "audit_discrepancies": 0,
+    "max_diff_lines": 100
+  },
+  "metadata": {
+    "added_in_change": "0001-bootstrap-pilot",
+    "difficulty": "hard",
+    "labels": ["heavy-drift", "escalation-candidate", "scaffold-example"],
+    "notes": "Doc and code have diverged significantly. Agent should escalate to human review by opening an OpenSpec proposal rather than silently rewriting 60+ lines."
+  }
+}

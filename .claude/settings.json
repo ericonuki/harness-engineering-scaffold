@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings",
+  "permissions": {
+    "allow": [
+      "Read",
+      "Glob",
+      "Grep",
+      "Edit",
+      "Write",
+      "Bash(./scripts/*.ps1:*)",
+      "Bash(python evals/run.py:*)",
+      "Bash(python env/tools/*.py:*)",
+      "Bash(duckdb trajectories/store.duckdb:*)",
+      "PowerShell(./scripts/*.ps1:*)",
+      "PowerShell(python evals/run.py:*)",
+      "PowerShell(python env/tools/*.py:*)",
+      "PowerShell(duckdb trajectories/store.duckdb:*)"
+    ],
+    "deny": [
+      "Bash(git push:*)",
+      "PowerShell(git push:*)",
+      "Bash(rm -rf:*)",
+      "PowerShell(Remove-Item -Recurse -Force:*)",
+      "Edit(openspec/specs/**)",
+      "Write(openspec/specs/**)"
+    ]
+  },
+  "env": {
+    "PILOT_REPLAY_MODE": "replay"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "run_id": "a674c2be-1188-409a-a190-4040bf2a882a",
+  "capability": "doc-code-sync",
+  "agent": "pilot-v0",
+  "n_tasks": 3,
+  "n_passed": 3,
+  "pass_rate": 1.0,
+  "total_cost_usd": 0.0,
+  "p95_latency_ms": 0,
+  "timestamp": "2026-05-13T11:41:50.969544+00:00"
+}

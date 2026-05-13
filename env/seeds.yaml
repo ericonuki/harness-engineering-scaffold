@@ -1,0 +1,34 @@
+# Determinism config for the pilot.
+#
+# Read by tools, agents, and the eval runner. Treat as a contract — changing
+# it without an OpenSpec proposal invalidates prior trajectories.
+
+llm:
+  # Provider seed if supported. Claude does not yet expose deterministic
+  # decoding, so we record/replay model responses instead (see `mode` below).
+  seed: 42
+  temperature: 0.0
+  top_p: 1.0
+  # mode:
+  #   live    — call the real provider, do not record
+  #   record  — call the real provider, write fixtures under env/fixtures/llm/
+  #   replay  — read from fixtures, error if missing
+  mode: replay
+
+tools:
+  # Default mode for every tool under env/tools/.
+  # Per-tool overrides go under `overrides:`.
+  mode: replay
+  overrides: {}
+  # example:
+  # overrides:
+  #   example_tool: record
+
+clock:
+  # Logical time pinned per task in fixture metadata. Set freeze: false to
+  # use wall-clock (dev only — breaks replay).
+  freeze: true
+
+random:
+  # Python random / numpy seeds set at runner startup.
+  seed: 1337

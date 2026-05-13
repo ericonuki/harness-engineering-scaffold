@@ -1,0 +1,16 @@
+services:
+  pilot:
+    build: .
+    image: harness-pilot:latest
+    container_name: harness-pilot
+    working_dir: /work
+    volumes:
+      - ../../:/work
+    environment:
+      PILOT_REPLAY_MODE: "${PILOT_REPLAY_MODE:-replay}"  # replay | record | live
+      PILOT_SEEDS_FILE: "/work/env/seeds.yaml"
+    # No network by default — tools that need it are recorded/replayed.
+    # Override at run time with: docker compose run --service-ports pilot ...
+    network_mode: "none"
+    stdin_open: true
+    tty: true

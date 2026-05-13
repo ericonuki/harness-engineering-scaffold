@@ -1,0 +1,19 @@
+{
+  "task_id": "doc-code-sync-001",
+  "capability": "doc-code-sync",
+  "inputs": {
+    "doc_path": "evals/fixtures/sample-repo/README.md",
+    "code_root": "evals/fixtures/sample-repo/src/",
+    "commit_sha": "scaffold-initial"
+  },
+  "expected": {
+    "audit_discrepancies": 0,
+    "max_diff_lines": 40
+  },
+  "metadata": {
+    "added_in_change": "0001-bootstrap-pilot",
+    "difficulty": "easy",
+    "labels": ["happy-path", "scaffold-example"],
+    "notes": "Doc is already in sync with code. Agent should make zero edits."
+  }
+}

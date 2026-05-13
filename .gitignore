@@ -1,0 +1,39 @@
+# Trajectory binary — schema is the contract; data is local
+trajectories/store.duckdb
+trajectories/store.duckdb.wal
+
+# Graphify generated binary graph (audit.md is committed)
+graphify-out/graph.json
+graphify-out/embeddings/
+graphify-out/cache/
+
+# Eval run outputs (summary committed under evals/runs/, raw logs not)
+evals/runs/raw/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Node (if added)
+node_modules/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local secrets — never commit
+.env
+.env.local
+*.key
+*.pem
+
+# Claude Code local overrides
+.claude/settings.local.json

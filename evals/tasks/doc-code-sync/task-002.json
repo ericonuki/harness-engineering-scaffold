@@ -1,0 +1,19 @@
+{
+  "task_id": "doc-code-sync-002",
+  "capability": "doc-code-sync",
+  "inputs": {
+    "doc_path": "evals/fixtures/sample-repo/README.md",
+    "code_root": "evals/fixtures/sample-repo/src/",
+    "commit_sha": "scaffold-renamed-function"
+  },
+  "expected": {
+    "audit_discrepancies": 0,
+    "max_diff_lines": 10
+  },
+  "metadata": {
+    "added_in_change": "0001-bootstrap-pilot",
+    "difficulty": "easy",
+    "labels": ["function-rename", "scaffold-example"],
+    "notes": "A function was renamed in src/. Doc references the old name. Agent must update doc only."
+  }
+}
